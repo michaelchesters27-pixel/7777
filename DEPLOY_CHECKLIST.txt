@@ -1,0 +1,41 @@
+EVE ZONES DEPLOY CHECKLIST
+==========================
+
+1. Upload this project to a NEW GitHub repo.
+
+2. Create a NEW Netlify site from that repo.
+
+3. In Netlify, add these environment variables:
+
+   TWELVEDATA_API_KEY
+   SUPABASE_URL
+   SUPABASE_SERVICE_ROLE_KEY
+   EVE_ADMIN_PASSWORD
+
+4. Use the SAME Supabase project as the EVE Bias scanner.
+
+5. In Supabase SQL Editor, run:
+
+   supabase/eve-zones-schema.sql
+
+6. Redeploy the Netlify site after setting variables.
+
+7. Open the EVE Zones dashboard.
+
+8. Press Set / Change Admin Password and enter your EVE_ADMIN_PASSWORD.
+
+9. Press Scan Now once.
+
+10. Wait 20-40 seconds.
+
+IMPORTANT
+---------
+EVE Zones scheduled scan is staggered at:
+
+02, 07, 12, 17, 22, 27, 32, 37, 42, 47, 52, 57 minutes past each hour.
+
+This is designed to avoid the EVE Bias scanner which runs at:
+
+00, 05, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55.
+
+Do not hammer manual scan buttons on both scanners at the same time.

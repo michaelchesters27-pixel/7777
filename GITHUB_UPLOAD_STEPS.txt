@@ -1,0 +1,28 @@
+GITHUB UPLOAD STEPS FOR EVE ZONES
+=================================
+
+1. Unzip this file.
+2. Open GitHub.
+3. Create a new repository.
+4. Name it something like:
+
+   eve-zones-machine
+
+5. Upload the full contents of the folder.
+6. Go to Netlify.
+7. Add new site from Git.
+8. Pick the new GitHub repo.
+9. Leave build command as:
+
+   npm run build
+
+10. Leave publish directory as:
+
+   public
+
+11. Deploy.
+
+12. Add Netlify environment variables.
+13. Redeploy.
+14. Run the Supabase SQL file.
+15. Open site and press Scan Now.
