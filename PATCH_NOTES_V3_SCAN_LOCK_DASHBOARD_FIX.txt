@@ -1,0 +1,11 @@
+EVE Zones v3 — 9 assets + scan-lock dashboard fix
+
+This patch keeps the existing 9-asset reduction and scheduled scan-lock protection, but fixes the visible dashboard behaviour.
+
+What changed:
+- skipped_recent_run records are still saved in eve_zones_scan_runs for audit/history.
+- skipped_recent_run no longer becomes the visible dashboard scan result.
+- skipped_recent_run no longer blocks the next proper scheduled scan.
+- latest-results now reads the latest real scan instead of the latest skipped duplicate.
+
+No Supabase SQL is required if v2 asset reduction has already been run.
