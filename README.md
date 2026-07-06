@@ -9,18 +9,15 @@ It is designed to run beside EVE Bias without exceeding Twelve Data's 55/minute 
 
 ## Markets
 
-- XAU/USD
-- XAG/USD
 - EUR/USD
 - GBP/USD
-- USD/JPY
 - AUD/USD
+- USD/JPY
 - USD/CAD
 - EUR/JPY
 - GBP/JPY
+- XAU/USD
 - BTC/USD
-- ETH/USD
-- SOL/USD
 
 ## Timeframes
 
